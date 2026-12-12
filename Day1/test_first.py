@@ -8,7 +8,7 @@ with sync_playwright() as p:
     title = page.title()
     print("Page title:", title)
 
-    assert title == "Exampl Domain"
+    assert title == "Example Domain"
     print("Test passed!")
 
     browser.close()
